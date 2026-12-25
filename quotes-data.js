@@ -1,5 +1,5 @@
 window.LCAI_QUOTES = {
-  "updatedAt": "2026-12-24T22:59:48+08:00",
+  "updatedAt": "2026-12-25T22:59:59+08:00",
   "fx": {
     "HKDCNY": 0.92
   },
@@ -30,14 +30,14 @@ window.LCAI_QUOTES = {
     },
     "1.601127": {
       "name": "赛力斯",
-      "price": 39.88,
-      "changePct": 0.08,
+      "price": 38.24,
+      "changePct": -4.11,
       "source": "eastmoney"
     },
     "0.002837": {
       "name": "英维克",
-      "price": 31.39,
-      "changePct": 1.03,
+      "price": 30.05,
+      "changePct": -4.27,
       "source": "eastmoney"
     }
   }
