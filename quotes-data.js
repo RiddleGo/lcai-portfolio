@@ -1,44 +1,44 @@
 window.LCAI_QUOTES = {
-  "updatedAt": "2026-12-30T23:26:21+08:00",
+  "updatedAt": "2026-12-31T23:36:12+08:00",
   "fx": {
     "HKDCNY": 0.92
   },
   "prices": {
     "116.01833": {
       "name": "平安好医生",
-      "price": 4.64,
-      "changePct": -0.11,
-      "source": "sina"
+      "price": 4.75,
+      "changePct": 2.37,
+      "source": "eastmoney"
     },
     "116.00700": {
       "name": "腾讯控股",
-      "price": 352.8,
-      "changePct": 1.32,
-      "source": "sina"
+      "price": 350.6,
+      "changePct": -0.62,
+      "source": "eastmoney"
     },
     "116.02013": {
       "name": "微盟集团",
       "price": 0.44,
-      "changePct": -3.3,
-      "source": "sina"
+      "changePct": 0.0,
+      "source": "eastmoney"
     },
     "116.06618": {
       "name": "京东健康",
-      "price": 37.0,
-      "changePct": 0.65,
-      "source": "sina"
+      "price": 37.2,
+      "changePct": 0.54,
+      "source": "eastmoney"
     },
     "1.601127": {
       "name": "赛力斯",
-      "price": 36.89,
-      "changePct": -1.23,
-      "source": "sina"
+      "price": 37.52,
+      "changePct": 1.71,
+      "source": "eastmoney"
     },
     "0.002837": {
       "name": "英维克",
-      "price": 29.89,
-      "changePct": -1.09,
-      "source": "sina"
+      "price": 31.42,
+      "changePct": 5.12,
+      "source": "eastmoney"
     }
   }
 };
