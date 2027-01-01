@@ -1,5 +1,5 @@
 window.LCAI_QUOTES = {
-  "updatedAt": "2026-12-31T23:36:12+08:00",
+  "updatedAt": "2027-01-01T23:57:33+08:00",
   "fx": {
     "HKDCNY": 0.92
   },
